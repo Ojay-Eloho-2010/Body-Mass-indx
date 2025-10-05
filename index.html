@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BODY MASS INDEX</title>
+  <style>
+     body {
+      background: #f2f6fc;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      color: #222;
+    }
+    .box {
+      width: 600px;
+      height: 600px;
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      padding: 40px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+    }
+    h1 {
+      color: #1b263b;
+      font-size: 28px;
+      margin-bottom: 25px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: 600;
+      color: #1e3d59;
+      text-align: left;
+      width: 80%;
+      font-size: 18px;
+    }
+    input {
+      width: 80%;
+      padding: 12px;
+      margin-top: 6px;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+      transition: border 0.2s ease;
+    }
+    input:focus {
+      outline: none;
+      border-color: #007bff;
+      box-shadow: 0 0 5px rgba(0,123,255,0.4);
+    }
+    button {
+      width: 80%;
+      background: #007bff;
+      color: white;
+      padding: 14px;
+      border: none;
+      border-radius: 10px;
+      margin-top: 30px;
+      font-size: 18px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    #result {
+      width: 80%;
+      margin-top: 30px;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: left;
+      font-size: 18px;
+      line-height: 1.6;
+      font-weight: 500;
+      background: #f9fafb;
+      border: 2px solid #e0e0e0;
+    }
+    .bmi-category {
+      font-weight: bold;
+      padding: 6px 12px;
+      border-radius: 5px;
+      display: inline-block;
+      font-size: 16px;
+    }
+    .normal {
+      background: #28a745;
+      color: #fff;
+    }
+    .under {
+      background: #ffc107;
+      color: #000;
+    }
+    .over {
+      background: #fd7e14;
+      color: #fff;
+    }
+    .risk {
+      background: #dc3545;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+ <center>
+   <h1>BODY MASS INDEX</h1>
+  
+    
+  <label for="Name">NAME: </label>
+  <input type="text" id="name" placeholder="Enter Your Name"><br><br>
+ 
+  <label for="Weight">WEIGHT:</label>
+  <input type="text" id="weight" placeholder="KG" maxlength="2" min = "0" max="40"> <span></span><br><br>
+
+  <label for="height">HEIGHT:</label>
+  <input type="number"  id="height"  placeholder="METERS"> <span></span><br><br>
+
+
+  <button onclick="checkBmi()">CHECK BMI</button>
+
+ </center>
+
+  <script src="./script.js">
+    
+  </script>
+</body>
+</html>
